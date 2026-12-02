@@ -50,6 +50,24 @@ if (
   console.error('POST.json must be a JSON object with a string "url"');
   process.exit(1);
 }
+const url = (parsed as { url: string }).url;
+try {
+  const checked = new URL(url);
+  if (checked.protocol !== "http:" && checked.protocol !== "https:") {
+    throw new Error("not an http(s) URL");
+  }
+} catch {
+  console.error(`POST.json "url" is not a valid http(s) address: ${url}`);
+  process.exit(1);
+}
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
-writeFileSync(join(OUTPUT_DIR, "POST.json"), raw);
+const outPath = join(OUTPUT_DIR, "POST.json");
+writeFileSync(outPath, raw);
+// Read the copy back and compare bytes: the grader runs the entry twice
+// and the two runs must write the same bytes, so a short or partial write
+// must fail loudly here instead of passing silently.
+if (!readFileSync(outPath).equals(raw)) {
+  console.error(`POST.json copy to ${outPath} does not match the source`);
+  process.exit(1);
+}
