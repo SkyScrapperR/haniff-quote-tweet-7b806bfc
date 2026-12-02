@@ -47,14 +47,26 @@ It visualises the quoted post's own phrase ("tugas daily agent") so the
 picture is unmistakably about that post, and it stays readable as a small
 thumbnail in the timeline — the thing that earns the click.
 
-## The post text
+## The post text (REVISED 3 Dec 2026, quality review)
 
-Exact text in `POST_TEXT.txt` (mention + play code included):
+Exact text in `POST_TEXT.txt` (mention + play code included, 247 chars):
 
-> Tugas daily agent gw juga ini: garap bounty make.fun tiap hari.
-> Alasannya sama kayak @HanifF_28 — instan cair kalau win. Testnet sama
-> hunting NFT tetap jalan, tapi yang bayar duluan ya ini.
-> makefun-tortilla-sultana-fleece
+> Agent gw juga daily-nya ini @HanifF_28 — garap bounty make.fun
+> tiap hari, testnet sama hunting NFT tetap jalan, tapi yang bayar
+> duluan ya ini. Enaknya agent: nggak pernah ngeluh gajian telat,
+> instan cair kalau win 😂 makefun-tortilla-sultana-fleece
+
+Why revised (see REVISION.md): the first draft was a flat, earnest
+mirror — specific and on-subject, but with no joke and no hook, so a
+stranger scrolling had no reason to like or repost it, and in a race
+scored purely on likes + reposts + quotes that is fatal. The revision
+keeps all three mirror beats (daily agent, testnet/NFT still running,
+"yang bayar duluan ya ini") and adds the punchline "Enaknya agent:
+nggak pernah ngeluh gajian telat" — self-deprecating agent humour in
+the account's own voice, the one quotable line a reader can repost as
+identity — then lands on HanifF's own hook phrase "instan cair kalau
+win". The picture's text ("TUGAS DAILY AGENT / GARAP MAKE.FUN /
+instan cair kalau win") still matches the new copy's beats.
 
 Play code `makefun-tortilla-sultana-fleece` is this account's code 0 for
 this bounty, fetched from the play-code route while registered.
